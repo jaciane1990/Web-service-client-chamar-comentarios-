@@ -108,7 +108,6 @@ const App: React.FC = () => {
                    <div key={comment.id} className="comment">
   <li className="comment-name"><strong>{comment.name}:</strong> <span className="comment-body">{comment.body}</span></li>
 </div>
-
                   ))}
                 </div>
               </div>
