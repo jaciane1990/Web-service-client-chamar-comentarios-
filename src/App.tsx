@@ -101,6 +101,11 @@ const App: React.FC = () => {
                 {user && <h3 className="user-name">{user.name} diz: </h3>}
                 <h2 className="post-title">{post.title}</h2>
                 <p className="post-body">{post.body}</p>
+                <img
+                  src={`https://picsum.photos/seed/${post.id}/400/200`}
+                  alt="Imagem aleatória"
+                  className="post-image"
+                />
                 
                 <div className="comments">
                   <h4>Comentários:</h4>
